@@ -69,4 +69,4 @@ Artigo completo
 
 O artigo apresenta a metodologia, as análises estatísticas, os resultados e as conclusões do projeto.
 
-[Visualizar artigo completo (PDF)](Artigo.pdf)
+[Visualizar artigo completo (PDF)](./Artigo.pdf)
