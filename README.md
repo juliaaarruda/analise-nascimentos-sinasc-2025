@@ -65,3 +65,8 @@ Sistema de Informações sobre Nascidos Vivos (SINASC) — Secretaria Municipal 
 ## Autoria
 
 Projeto acadêmico desenvolvido individualmente como exercício de análise estatística e programação em Python.
+Artigo completo
+
+O artigo apresenta a metodologia, as análises estatísticas, os resultados e as conclusões do projeto.
+
+Visualizar artigo completo (PDF)
