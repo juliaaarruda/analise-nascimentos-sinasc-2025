@@ -52,7 +52,7 @@ Foram realizadas as seguintes etapas:
 
 ### Associação entre consultas de pré-natal e semanas de gestação — nascimentos a termo
 
-![Dispersão dos nascimentos a termo](resultados/dispersao_termo.png)
+![Dispersão dos nascimentos a termo](resultados/dispersao.termo.png)
 
 ## Limitações
 
